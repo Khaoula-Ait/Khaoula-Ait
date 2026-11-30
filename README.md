@@ -29,7 +29,7 @@ A structured archive of over 200 algorithmic challenges covering data structures
 ### 🛠️ Tech Stack & Core Competencies
 - **Languages:** C#, C++, SQL / T-SQL
 - **Frameworks & Data:** .NET Framework, Windows Forms, ADO.NET, Microsoft SQL Server
-- **Engineering Practices:** 3-Layer Architecture, Relational Modeling, OOP, Git/GitHub## Hi there 👋
+- **Engineering Practices:** 3-Layer Architecture, Relational Modeling, OOP, Git/GitHub
 
 <!--
 **Khaoula-Ait/Khaoula-Ait** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
